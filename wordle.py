@@ -155,7 +155,7 @@ def main():
     if won:
         msgs = ["Genie! 🧠", "Ausgezeichnet! 🌟", "Super! 🎉", "Gut gemacht! 👏", "Schön! 😊", "Puh, gerade noch! 😅"]
         print(f"  {BOLD}{msgs[min(len(guesses)-1, 5)]}{RESET}")
-        print(f"  Du hast {len(guesses)}/6 Versuchen gebraucht.\n")
+        print(f"  Du hast {len(guesses)}/6 Versuche gebraucht.\n")
     else:
         print(f"  Schade! Das Wort war: {BOLD}{target}{RESET}\n")
 
